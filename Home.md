@@ -4,4 +4,4 @@
 |Scenario|Test Profile| Scenarios Included |Ticket Details| Status | Comments|
 |---|---|---|---|---|---|
 |Baseline without LLM interactions | 30 mins, for 50 vusers | User registration, role assignement, login and deletion|     [AT-143](https://dandilion.atlassian.net/browse/AT-143) | Complete | Scaled upto: 4; 100% APIs successful; 60% CPU; 35% Memory |  |
-|Previous + Create Interactions | 30 mins, for 50 vusers | User registration, role assignement, login, create interaction and deletion|     [AT-144](https://dandilion.atlassian.net/browse/AT-144) | Complete | Scaled upto: 3; 100% APIs successful; 84% CPU; 45% Memory |  |
+|Previous + Create Interactions | 30 mins, for 50 vusers | User registration, role assignement, login, create interaction and deletion|     [AT-144](https://dandilion.atlassian.net/browse/AT-144) | Complete | Scaled upto: 4; 100% APIs successful; 84% CPU; 45% Memory |  |
