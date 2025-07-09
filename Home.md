@@ -4,7 +4,7 @@
 |Scenario|Test Profile| Scenarios Included |Ticket Details| Status | Comments|
 |---|---|---|---|---|---|
 |Baseline | 3 mins, for Contast 24 vusers | User registration, role assignement, login, create interaction and deletion|     [AT-145](https://dandilion.atlassian.net/browse/AT-145) | Complete | Scaled upto: 1; 100% APIs successful; 100% CPU; 54% Memory |  |
-|Baseline + generate citations| 3 mins, for Contast 1 vusers | User registration, role assignement, login, create interaction, generate citations and deletion|     [AT-146](https://dandilion.atlassian.net/browse/AT-146) | Incomplete |  |  |
+|Baseline + generate citations| 3 mins, for Contast 1 vusers | User registration, role assignement, login, create interaction, generate citations and deletion|     [AT-146](https://dandilion.atlassian.net/browse/AT-146) | Complete |  Task: 1; 100% API Success; CPU: 2%: Memory: 55%|  |
 
 
 
