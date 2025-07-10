@@ -8,7 +8,7 @@
 |Previous + generate response| 3 mins, for Contast 1 vusers | User registration, role assignement, login, create interaction, generate citations, generate response and deletion|     [AT-147](https://dandilion.atlassian.net/browse/AT-147) | Complete |  Task: 1; 100% API Success; CPU: 2%: Memory: 55%|  |
 |Previous | 5 mins, for Contast 4 vusers | User registration, role assignement, login, create interaction, generate citations, generate response and deletion|     [AT-148](https://dandilion.atlassian.net/browse/AT-148) | Complete |  Task: 1; 100% API Success; CPU: 8%: Memory: 56%|  |
 |Previous + reduced DB pool size in code | 3 mins, for Contast 4 vusers | User registration, role assignement, login, create interaction, generate citations, generate response and deletion|     [AT-149](https://dandilion.atlassian.net/browse/AT-149) | Complete | Workers: 4; Task: 1; 100% API Success; 7% CPU; 50% Mem |  |
-|Previous + reduced DB pool size in code | 3 mins, for Contast 4 vusers | User registration, role assignement, login, create interaction, generate citations, generate response and deletion|     [AT-150](https://dandilion.atlassian.net/browse/AT-150) | In progress | Workers: 8; Task: 1;  API Success;  CPU;  Mem |  |
+|Previous + reduced DB pool size in code | 3 mins, for Contast 4 vusers | User registration, role assignement, login, create interaction, generate citations, generate response and deletion|     [AT-150](https://dandilion.atlassian.net/browse/AT-150) | Complete | Workers: 8; Task: 1; 100% API Success; 10% CPU; 94% Mem |  |
 
 
 ***
